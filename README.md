@@ -149,3 +149,7 @@ flutter config --jdk-dir "C:\Program Files\Android\Android Studio\jbr"
 ## Before you publish
 
 The app is signed with the debug key. For a store release, choose your own `applicationId` in `android/app/build.gradle.kts`, add a [release signing key](https://docs.flutter.dev/deployment/android#sign-the-app), and replace the simulated services.
+
+## License
+
+[MIT](LICENSE) © 2026 SM Nadim Mahmud
