@@ -1,0 +1,46 @@
+name: cartwell
+description: "A home-goods shopping app with a fully offline demo mode."
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: ^3.14.0
+  flutter: ">=3.50.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  crypto: ^3.0.8
+  flutter_riverpod: ^3.5.0
+  flutter_svg: ^2.6.0
+  go_router: ^18.2.1
+  intl: ^0.20.3
+  # Material widgets ship outside the Flutter SDK as of this Flutter release.
+  material_ui: ^1.14.0
+  path: ^1.9.1
+  shared_preferences: ^2.5.6
+  sqflite: ^2.4.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  # Runs the real SQLite repositories on the host machine during `flutter test`.
+  sqflite_common_ffi: ^2.4.8
+
+# sqlite3 is a transitive, test-only dependency. Its build hook downloads a
+# binary from GitHub by default, which makes clean builds need that host.
+# Using the operating system's SQLite removes the download.
+hooks:
+  user_defines:
+    sqlite3:
+      source: system
+      name:
+        windows: winsqlite3
+        default: sqlite3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/products/

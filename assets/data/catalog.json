@@ -1,0 +1,1196 @@
+{
+  "products": [
+    {
+      "id": "kettle",
+      "name": "Harbour Stovetop Kettle",
+      "category": "kitchen",
+      "tagline": "Boils 1.7 litres, whistles once",
+      "description": "A stainless steel kettle with an enamel coat and a beech lid knob. The spout is narrow enough for pour-over coffee, and the handle stays cool on a gas flame.",
+      "priceSen": 15900,
+      "compareAtSen": 18900,
+      "stock": 14,
+      "art": "kettle",
+      "variants": [
+        {
+          "name": "Clay",
+          "color": "#C9543A"
+        },
+        {
+          "name": "Harbour blue",
+          "color": "#3B5B8C"
+        },
+        {
+          "name": "Pine",
+          "color": "#2F6F62"
+        }
+      ],
+      "specs": {
+        "Capacity": "1.7 L",
+        "Material": "Enamelled stainless steel",
+        "Hob types": "Gas, electric, induction",
+        "Weight": "1.1 kg"
+      },
+      "featured": true,
+      "addedDaysAgo": 40,
+      "reviews": [
+        {
+          "author": "Mei L.",
+          "rating": 5,
+          "body": "The whistle is loud but short. Pours neatly and the handle really does stay cool.",
+          "daysAgo": 12
+        },
+        {
+          "author": "Arif R.",
+          "rating": 4,
+          "body": "Lovely colour. Slightly heavier than I expected when full.",
+          "daysAgo": 31
+        },
+        {
+          "author": "Joanna P.",
+          "rating": 5,
+          "body": "Works on induction, which I was worried about.",
+          "daysAgo": 58
+        }
+      ]
+    },
+    {
+      "id": "mug",
+      "name": "Dune Stoneware Mug",
+      "category": "kitchen",
+      "tagline": "Hand-dipped, holds 350 ml",
+      "description": "Each mug is dipped by hand, so the glaze line sits at a slightly different height on every one. The unglazed base is sanded smooth and will not mark a table.",
+      "priceSen": 3900,
+      "compareAtSen": null,
+      "stock": 62,
+      "art": "mug",
+      "variants": [
+        {
+          "name": "Harbour blue",
+          "color": "#3B5B8C"
+        },
+        {
+          "name": "Ochre",
+          "color": "#D9A441"
+        },
+        {
+          "name": "Plum",
+          "color": "#8C5A78"
+        },
+        {
+          "name": "Olive",
+          "color": "#7A8B5A"
+        }
+      ],
+      "specs": {
+        "Capacity": "350 ml",
+        "Material": "Stoneware",
+        "Dishwasher safe": "Yes",
+        "Microwave safe": "Yes"
+      },
+      "featured": false,
+      "addedDaysAgo": 12,
+      "reviews": [
+        {
+          "author": "Priya S.",
+          "rating": 5,
+          "body": "Bought two, came back for four more.",
+          "daysAgo": 6
+        },
+        {
+          "author": "Daniel K.",
+          "rating": 4,
+          "body": "Good size. Mine has a wavy glaze line, which I like.",
+          "daysAgo": 19
+        },
+        {
+          "author": "Hana T.",
+          "rating": 5,
+          "body": "The rough base feels great in the hand.",
+          "daysAgo": 44
+        }
+      ]
+    },
+    {
+      "id": "skillet",
+      "name": "Ember Cast-Iron Skillet",
+      "category": "kitchen",
+      "tagline": "26 cm, seasoned and ready to use",
+      "description": "Pre-seasoned with flaxseed oil at the foundry. Use it on the hob, in the oven or over a fire, wipe it out, and it gets better every month.",
+      "priceSen": 21900,
+      "compareAtSen": null,
+      "stock": 9,
+      "art": "skillet",
+      "variants": [
+        {
+          "name": "Charcoal",
+          "color": "#4A5056"
+        },
+        {
+          "name": "Signal red",
+          "color": "#C8372D"
+        },
+        {
+          "name": "Olive",
+          "color": "#7A8B5A"
+        }
+      ],
+      "specs": {
+        "Diameter": "26 cm",
+        "Material": "Cast iron",
+        "Oven safe": "Up to 260 °C",
+        "Weight": "2.4 kg"
+      },
+      "featured": false,
+      "addedDaysAgo": 85,
+      "reviews": [
+        {
+          "author": "Marcus W.",
+          "rating": 5,
+          "body": "Eggs slid off on day one.",
+          "daysAgo": 15
+        },
+        {
+          "author": "Siti N.",
+          "rating": 4,
+          "body": "Heavy, as cast iron is. Heats very evenly.",
+          "daysAgo": 40
+        }
+      ]
+    },
+    {
+      "id": "pourover",
+      "name": "Slowdrip Coffee Set",
+      "category": "kitchen",
+      "tagline": "Dripper, carafe and 40 filters",
+      "description": "A ceramic dripper that sits on a borosilicate carafe. The set makes three cups and comes with a first box of paper filters.",
+      "priceSen": 12900,
+      "compareAtSen": 15900,
+      "stock": 21,
+      "art": "pourover",
+      "variants": [
+        {
+          "name": "Sky",
+          "color": "#7FA9C4"
+        },
+        {
+          "name": "Clay",
+          "color": "#C9543A"
+        },
+        {
+          "name": "Pine",
+          "color": "#2F6F62"
+        }
+      ],
+      "specs": {
+        "Capacity": "600 ml",
+        "Material": "Ceramic, borosilicate glass",
+        "Includes": "40 paper filters",
+        "Dishwasher safe": "Yes"
+      },
+      "featured": true,
+      "addedDaysAgo": 5,
+      "reviews": [
+        {
+          "author": "Lucas F.",
+          "rating": 5,
+          "body": "Three good cups in four minutes.",
+          "daysAgo": 3
+        },
+        {
+          "author": "Aisha M.",
+          "rating": 4,
+          "body": "Wish it came with more filters, otherwise perfect.",
+          "daysAgo": 4
+        },
+        {
+          "author": "Ben H.",
+          "rating": 5,
+          "body": "Looks good enough to leave out on the counter.",
+          "daysAgo": 5
+        }
+      ]
+    },
+    {
+      "id": "tasklamp",
+      "name": "Arc Task Lamp",
+      "category": "lighting",
+      "tagline": "Two joints, three brightness steps",
+      "description": "The brass joints hold any angle without tightening. Light is warm at 2700 K and the shade is deep enough that you never see the bulb from your chair.",
+      "priceSen": 24900,
+      "compareAtSen": null,
+      "stock": 11,
+      "art": "tasklamp",
+      "variants": [
+        {
+          "name": "Pine",
+          "color": "#2F6F62"
+        },
+        {
+          "name": "Charcoal",
+          "color": "#4A5056"
+        },
+        {
+          "name": "Ochre",
+          "color": "#D9A441"
+        }
+      ],
+      "specs": {
+        "Power": "8 W LED",
+        "Colour temperature": "2700 K",
+        "Cable length": "1.8 m",
+        "Dimmable": "3 steps"
+      },
+      "featured": true,
+      "addedDaysAgo": 18,
+      "reviews": [
+        {
+          "author": "Nadia O.",
+          "rating": 5,
+          "body": "Holds its position and the light is easy on my eyes at night.",
+          "daysAgo": 8
+        },
+        {
+          "author": "Tom E.",
+          "rating": 4,
+          "body": "Base is smaller than it looks but very stable.",
+          "daysAgo": 16
+        }
+      ]
+    },
+    {
+      "id": "pendant",
+      "name": "Dome Pendant",
+      "category": "lighting",
+      "tagline": "Spun aluminium, 38 cm wide",
+      "description": "A wide dome that throws a soft pool of light over a dining table. The inside is painted cream so the light stays warm.",
+      "priceSen": 28900,
+      "compareAtSen": 34900,
+      "stock": 7,
+      "art": "pendant",
+      "variants": [
+        {
+          "name": "Harbour blue",
+          "color": "#3B5B8C"
+        },
+        {
+          "name": "Clay",
+          "color": "#C9543A"
+        },
+        {
+          "name": "Olive",
+          "color": "#7A8B5A"
+        }
+      ],
+      "specs": {
+        "Diameter": "38 cm",
+        "Material": "Spun aluminium",
+        "Bulb": "E27, not included",
+        "Cable length": "2 m"
+      },
+      "featured": false,
+      "addedDaysAgo": 60,
+      "reviews": [
+        {
+          "author": "Grace Y.",
+          "rating": 5,
+          "body": "Changed the whole dining room.",
+          "daysAgo": 21
+        },
+        {
+          "author": "Ivan D.",
+          "rating": 3,
+          "body": "Beautiful shade, but the cable was a bit short for my ceiling.",
+          "daysAgo": 50
+        }
+      ]
+    },
+    {
+      "id": "mushroomlamp",
+      "name": "Morel Table Lamp",
+      "category": "lighting",
+      "tagline": "Rechargeable, 12 hours a charge",
+      "description": "Move it from the desk to the balcony. Tap the cap to change brightness, and charge it over USB-C about once a week.",
+      "priceSen": 18900,
+      "compareAtSen": null,
+      "stock": 18,
+      "art": "mushroomlamp",
+      "variants": [
+        {
+          "name": "Ochre",
+          "color": "#D9A441"
+        },
+        {
+          "name": "Blush",
+          "color": "#DD9A8F"
+        },
+        {
+          "name": "Plum",
+          "color": "#8C5A78"
+        }
+      ],
+      "specs": {
+        "Battery life": "12 hours",
+        "Charging": "USB-C, 3 hours",
+        "Power": "4 W LED",
+        "Height": "24 cm"
+      },
+      "featured": true,
+      "addedDaysAgo": 3,
+      "reviews": [
+        {
+          "author": "Farah Z.",
+          "rating": 5,
+          "body": "Lives on my balcony now. Charged it once in ten days.",
+          "daysAgo": 2
+        },
+        {
+          "author": "Kevin C.",
+          "rating": 5,
+          "body": "Soft light and a very satisfying tap.",
+          "daysAgo": 3
+        }
+      ]
+    },
+    {
+      "id": "candle",
+      "name": "Cedar and Salt Candle",
+      "category": "lighting",
+      "tagline": "45 hours, soy wax",
+      "description": "Cedar first, then sea salt and a little black pepper. The jar is thick glass and makes a good pencil pot once the wax is gone.",
+      "priceSen": 6900,
+      "compareAtSen": 8900,
+      "stock": 40,
+      "art": "candle",
+      "variants": [
+        {
+          "name": "Ochre",
+          "color": "#D9A441"
+        },
+        {
+          "name": "Sand",
+          "color": "#CDB591"
+        },
+        {
+          "name": "Sky",
+          "color": "#7FA9C4"
+        }
+      ],
+      "specs": {
+        "Burn time": "45 hours",
+        "Wax": "Soy blend",
+        "Wick": "Cotton",
+        "Weight": "220 g"
+      },
+      "featured": false,
+      "addedDaysAgo": 33,
+      "reviews": [
+        {
+          "author": "Olivia R.",
+          "rating": 4,
+          "body": "Subtle scent, not perfume-y.",
+          "daysAgo": 11
+        },
+        {
+          "author": "Raj V.",
+          "rating": 5,
+          "body": "Burns evenly to the edge.",
+          "daysAgo": 27
+        },
+        {
+          "author": "Emma B.",
+          "rating": 4,
+          "body": "Nice jar. Would love a larger size.",
+          "daysAgo": 32
+        }
+      ]
+    },
+    {
+      "id": "armchair",
+      "name": "Loaf Armchair",
+      "category": "living",
+      "tagline": "Deep seat, washable covers",
+      "description": "A low, generous chair you can sit in sideways. The covers zip off and go in a 30 °C wash, and the legs screw on without tools.",
+      "priceSen": 129900,
+      "compareAtSen": 149900,
+      "stock": 4,
+      "art": "armchair",
+      "variants": [
+        {
+          "name": "Clay",
+          "color": "#C9543A"
+        },
+        {
+          "name": "Pine",
+          "color": "#2F6F62"
+        },
+        {
+          "name": "Harbour blue",
+          "color": "#3B5B8C"
+        },
+        {
+          "name": "Plum",
+          "color": "#8C5A78"
+        }
+      ],
+      "specs": {
+        "Width": "88 cm",
+        "Seat height": "41 cm",
+        "Cover": "Cotton-linen, washable",
+        "Assembly": "Legs only, no tools"
+      },
+      "featured": true,
+      "addedDaysAgo": 25,
+      "reviews": [
+        {
+          "author": "Sofia G.",
+          "rating": 5,
+          "body": "My cat and I are in a dispute over who owns it.",
+          "daysAgo": 9
+        },
+        {
+          "author": "Haziq I.",
+          "rating": 5,
+          "body": "Washed the covers twice, no shrinking.",
+          "daysAgo": 20
+        },
+        {
+          "author": "Peter N.",
+          "rating": 4,
+          "body": "Deep seat. Great if you are tall.",
+          "daysAgo": 24
+        }
+      ]
+    },
+    {
+      "id": "stool",
+      "name": "Tripod Stool",
+      "category": "living",
+      "tagline": "Beech legs, padded seat",
+      "description": "Works as a spare seat, a side table or a step to the top shelf. Three legs mean it never wobbles on an uneven floor.",
+      "priceSen": 17900,
+      "compareAtSen": null,
+      "stock": 16,
+      "art": "stool",
+      "variants": [
+        {
+          "name": "Signal red",
+          "color": "#C8372D"
+        },
+        {
+          "name": "Olive",
+          "color": "#7A8B5A"
+        },
+        {
+          "name": "Harbour blue",
+          "color": "#3B5B8C"
+        }
+      ],
+      "specs": {
+        "Height": "45 cm",
+        "Material": "Solid beech, wool blend",
+        "Max load": "120 kg",
+        "Weight": "3.2 kg"
+      },
+      "featured": false,
+      "addedDaysAgo": 70,
+      "reviews": [
+        {
+          "author": "Yuki A.",
+          "rating": 4,
+          "body": "Solid and simple. Used as a side table most days.",
+          "daysAgo": 36
+        },
+        {
+          "author": "Laura M.",
+          "rating": 5,
+          "body": "No wobble on our old tiles.",
+          "daysAgo": 61
+        }
+      ]
+    },
+    {
+      "id": "vase",
+      "name": "Ridge Vase",
+      "category": "living",
+      "tagline": "Ribbed stoneware, 24 cm tall",
+      "description": "The ribs are cut by hand while the clay is still damp. A narrow neck keeps three or four stems upright without wire.",
+      "priceSen": 9900,
+      "compareAtSen": null,
+      "stock": 23,
+      "art": "vase",
+      "variants": [
+        {
+          "name": "Olive",
+          "color": "#7A8B5A"
+        },
+        {
+          "name": "Blush",
+          "color": "#DD9A8F"
+        },
+        {
+          "name": "Charcoal",
+          "color": "#4A5056"
+        }
+      ],
+      "specs": {
+        "Height": "24 cm",
+        "Material": "Stoneware",
+        "Watertight": "Yes",
+        "Stems": "Not included"
+      },
+      "featured": false,
+      "addedDaysAgo": 9,
+      "reviews": [
+        {
+          "author": "Chloe J.",
+          "rating": 5,
+          "body": "Holds three stems upright, exactly as described.",
+          "daysAgo": 7
+        },
+        {
+          "author": "Amir S.",
+          "rating": 4,
+          "body": "Smaller neck than I pictured but it looks great.",
+          "daysAgo": 8
+        }
+      ]
+    },
+    {
+      "id": "wallclock",
+      "name": "Quarter Wall Clock",
+      "category": "living",
+      "tagline": "Silent sweep, 30 cm",
+      "description": "A quiet movement with no tick, so it can hang in a bedroom. The red second hand is there so you can tell it is running.",
+      "priceSen": 11900,
+      "compareAtSen": 13900,
+      "stock": 19,
+      "art": "wallclock",
+      "variants": [
+        {
+          "name": "Plum",
+          "color": "#8C5A78"
+        },
+        {
+          "name": "Pine",
+          "color": "#2F6F62"
+        },
+        {
+          "name": "Charcoal",
+          "color": "#4A5056"
+        }
+      ],
+      "specs": {
+        "Diameter": "30 cm",
+        "Movement": "Silent quartz",
+        "Battery": "1 × AA",
+        "Case": "Powder-coated steel"
+      },
+      "featured": false,
+      "addedDaysAgo": 48,
+      "reviews": [
+        {
+          "author": "Diana F.",
+          "rating": 5,
+          "body": "Truly silent.",
+          "daysAgo": 18
+        },
+        {
+          "author": "Wei Jie T.",
+          "rating": 4,
+          "body": "Easy to read from across the room.",
+          "daysAgo": 39
+        }
+      ]
+    },
+    {
+      "id": "notebook",
+      "name": "Field Notebook",
+      "category": "desk",
+      "tagline": "192 dotted pages, lies flat",
+      "description": "Thread-sewn so it opens flat from the first page. The paper is 100 gsm and takes fountain pen ink without bleeding through.",
+      "priceSen": 4500,
+      "compareAtSen": null,
+      "stock": 75,
+      "art": "notebook",
+      "variants": [
+        {
+          "name": "Olive",
+          "color": "#7A8B5A"
+        },
+        {
+          "name": "Harbour blue",
+          "color": "#3B5B8C"
+        },
+        {
+          "name": "Clay",
+          "color": "#C9543A"
+        },
+        {
+          "name": "Charcoal",
+          "color": "#4A5056"
+        }
+      ],
+      "specs": {
+        "Pages": "192, dotted",
+        "Paper": "100 gsm",
+        "Size": "A5",
+        "Binding": "Thread-sewn"
+      },
+      "featured": false,
+      "addedDaysAgo": 15,
+      "reviews": [
+        {
+          "author": "Rosa C.",
+          "rating": 5,
+          "body": "Fountain pen friendly at last.",
+          "daysAgo": 5
+        },
+        {
+          "author": "Omar B.",
+          "rating": 5,
+          "body": "Opens flat, stays flat.",
+          "daysAgo": 10
+        },
+        {
+          "author": "Lily W.",
+          "rating": 4,
+          "body": "I'd like a lined version too.",
+          "daysAgo": 14
+        }
+      ]
+    },
+    {
+      "id": "keyboard",
+      "name": "Tern Mechanical Keyboard",
+      "category": "desk",
+      "tagline": "Compact layout, quiet switches",
+      "description": "A 65 percent board with quiet tactile switches. It pairs with three devices and remembers which one you used last.",
+      "priceSen": 32900,
+      "compareAtSen": 38900,
+      "stock": 8,
+      "art": "keyboard",
+      "variants": [
+        {
+          "name": "Pine",
+          "color": "#2F6F62"
+        },
+        {
+          "name": "Charcoal",
+          "color": "#4A5056"
+        },
+        {
+          "name": "Blush",
+          "color": "#DD9A8F"
+        }
+      ],
+      "specs": {
+        "Layout": "65 percent",
+        "Switches": "Quiet tactile",
+        "Connection": "Bluetooth, USB-C",
+        "Battery life": "6 weeks"
+      },
+      "featured": true,
+      "addedDaysAgo": 7,
+      "reviews": [
+        {
+          "author": "Jason L.",
+          "rating": 5,
+          "body": "Quiet enough for the library.",
+          "daysAgo": 4
+        },
+        {
+          "author": "Mina K.",
+          "rating": 4,
+          "body": "Switching between laptop and tablet is quick. Took a day to get used to the layout.",
+          "daysAgo": 6
+        }
+      ]
+    },
+    {
+      "id": "organiser",
+      "name": "Tidy Desk Organiser",
+      "category": "desk",
+      "tagline": "Two pots, one small drawer",
+      "description": "One tall pot for pens, one short pot for everything else, and a drawer for the things you would rather not look at.",
+      "priceSen": 7900,
+      "compareAtSen": null,
+      "stock": 31,
+      "art": "organiser",
+      "variants": [
+        {
+          "name": "Plum",
+          "color": "#8C5A78"
+        },
+        {
+          "name": "Sand",
+          "color": "#CDB591"
+        },
+        {
+          "name": "Sky",
+          "color": "#7FA9C4"
+        }
+      ],
+      "specs": {
+        "Width": "18 cm",
+        "Material": "Powder-coated steel",
+        "Drawers": "1",
+        "Contents": "Stationery not included"
+      },
+      "featured": false,
+      "addedDaysAgo": 52,
+      "reviews": [
+        {
+          "author": "Helen S.",
+          "rating": 4,
+          "body": "The drawer is small but useful.",
+          "daysAgo": 26
+        },
+        {
+          "author": "Zul H.",
+          "rating": 5,
+          "body": "Desk finally looks sane.",
+          "daysAgo": 47
+        }
+      ]
+    },
+    {
+      "id": "pen",
+      "name": "Axis Fountain Pen",
+      "category": "desk",
+      "tagline": "Fine nib, refillable",
+      "description": "A balanced aluminium body with a steel nib that is smooth out of the box. Takes standard cartridges, and a converter is included.",
+      "priceSen": 8900,
+      "compareAtSen": null,
+      "stock": 27,
+      "art": "pen",
+      "variants": [
+        {
+          "name": "Signal red",
+          "color": "#C8372D"
+        },
+        {
+          "name": "Harbour blue",
+          "color": "#3B5B8C"
+        },
+        {
+          "name": "Charcoal",
+          "color": "#4A5056"
+        }
+      ],
+      "specs": {
+        "Nib": "Fine, steel",
+        "Body": "Anodised aluminium",
+        "Refill": "Cartridge or converter",
+        "Weight": "24 g"
+      },
+      "featured": false,
+      "addedDaysAgo": 22,
+      "reviews": [
+        {
+          "author": "Victor A.",
+          "rating": 5,
+          "body": "Smooth nib with no scratchiness.",
+          "daysAgo": 13
+        },
+        {
+          "author": "Nur I.",
+          "rating": 4,
+          "body": "Great starter pen.",
+          "daysAgo": 21
+        }
+      ]
+    },
+    {
+      "id": "headphones",
+      "name": "Hush Over-Ear Headphones",
+      "category": "audio",
+      "tagline": "Noise cancelling, 38 hours",
+      "description": "Plush pads, a light frame and noise cancelling that handles trains and open offices. Ten minutes on the charger gives you four hours.",
+      "priceSen": 59900,
+      "compareAtSen": 69900,
+      "stock": 10,
+      "art": "headphones",
+      "variants": [
+        {
+          "name": "Plum",
+          "color": "#8C5A78"
+        },
+        {
+          "name": "Charcoal",
+          "color": "#4A5056"
+        },
+        {
+          "name": "Sand",
+          "color": "#CDB591"
+        }
+      ],
+      "specs": {
+        "Battery life": "38 hours",
+        "Charging": "USB-C",
+        "Weight": "254 g",
+        "Connection": "Bluetooth, 3.5 mm"
+      },
+      "featured": true,
+      "addedDaysAgo": 10,
+      "reviews": [
+        {
+          "author": "Alya D.",
+          "rating": 5,
+          "body": "Bus engine noise just disappears.",
+          "daysAgo": 5
+        },
+        {
+          "author": "Chris T.",
+          "rating": 4,
+          "body": "Very comfortable. The app-free setup is a bonus.",
+          "daysAgo": 7
+        },
+        {
+          "author": "Mei L.",
+          "rating": 5,
+          "body": "Battery claim is accurate, I get most of a week.",
+          "daysAgo": 9
+        }
+      ]
+    },
+    {
+      "id": "speaker",
+      "name": "Mono Shelf Speaker",
+      "category": "audio",
+      "tagline": "One box, room-filling sound",
+      "description": "A single speaker tuned for small rooms. One knob does volume and power, and two of them pair as a stereo set.",
+      "priceSen": 44900,
+      "compareAtSen": null,
+      "stock": 12,
+      "art": "speaker",
+      "variants": [
+        {
+          "name": "Charcoal",
+          "color": "#4A5056"
+        },
+        {
+          "name": "Olive",
+          "color": "#7A8B5A"
+        },
+        {
+          "name": "Clay",
+          "color": "#C9543A"
+        }
+      ],
+      "specs": {
+        "Output": "40 W",
+        "Connection": "Bluetooth, line in",
+        "Height": "26 cm",
+        "Stereo pairing": "Yes"
+      },
+      "featured": false,
+      "addedDaysAgo": 38,
+      "reviews": [
+        {
+          "author": "Sam P.",
+          "rating": 5,
+          "body": "More bass than a box this size should have.",
+          "daysAgo": 17
+        },
+        {
+          "author": "Ines R.",
+          "rating": 4,
+          "body": "One knob for everything is charming.",
+          "daysAgo": 34
+        }
+      ]
+    },
+    {
+      "id": "earbuds",
+      "name": "Pebble Earbuds",
+      "category": "audio",
+      "tagline": "Small case, big battery",
+      "description": "The case is the size of a matchbox and holds three extra charges. Four sizes of tips are in the box.",
+      "priceSen": 27900,
+      "compareAtSen": 31900,
+      "stock": 0,
+      "art": "earbuds",
+      "variants": [
+        {
+          "name": "Sky",
+          "color": "#7FA9C4"
+        },
+        {
+          "name": "Pine",
+          "color": "#2F6F62"
+        },
+        {
+          "name": "Blush",
+          "color": "#DD9A8F"
+        }
+      ],
+      "specs": {
+        "Battery life": "7 + 21 hours",
+        "Charging": "USB-C",
+        "Water resistance": "IPX4",
+        "Tips": "4 sizes"
+      },
+      "featured": false,
+      "addedDaysAgo": 28,
+      "reviews": [
+        {
+          "author": "Kumar J.",
+          "rating": 4,
+          "body": "Tiny case, good fit.",
+          "daysAgo": 16
+        },
+        {
+          "author": "Bella O.",
+          "rating": 3,
+          "body": "Sound is good, but I keep misplacing the case.",
+          "daysAgo": 25
+        }
+      ]
+    },
+    {
+      "id": "radio",
+      "name": "Porter Portable Radio",
+      "category": "audio",
+      "tagline": "FM, Bluetooth and a real dial",
+      "description": "Turn the dial and it finds the station. Bluetooth is there when you want it, and the battery lasts a long weekend.",
+      "priceSen": 34900,
+      "compareAtSen": null,
+      "stock": 6,
+      "art": "radio",
+      "variants": [
+        {
+          "name": "Ochre",
+          "color": "#D9A441"
+        },
+        {
+          "name": "Signal red",
+          "color": "#C8372D"
+        },
+        {
+          "name": "Pine",
+          "color": "#2F6F62"
+        }
+      ],
+      "specs": {
+        "Bands": "FM, DAB+",
+        "Battery life": "24 hours",
+        "Connection": "Bluetooth",
+        "Weight": "1.3 kg"
+      },
+      "featured": true,
+      "addedDaysAgo": 2,
+      "reviews": [
+        {
+          "author": "George H.",
+          "rating": 5,
+          "body": "The dial has a lovely weight to it.",
+          "daysAgo": 1
+        },
+        {
+          "author": "Aina Y.",
+          "rating": 4,
+          "body": "Sounds warm. Great in the kitchen.",
+          "daysAgo": 2
+        }
+      ]
+    },
+    {
+      "id": "backpack",
+      "name": "Ridgeway Backpack",
+      "category": "carry",
+      "tagline": "20 litres, fits a 15-inch laptop",
+      "description": "Waxed canvas with a padded laptop sleeve and two bottle pockets. The leather straps soften in about a month.",
+      "priceSen": 26900,
+      "compareAtSen": null,
+      "stock": 13,
+      "art": "backpack",
+      "variants": [
+        {
+          "name": "Pine",
+          "color": "#2F6F62"
+        },
+        {
+          "name": "Harbour blue",
+          "color": "#3B5B8C"
+        },
+        {
+          "name": "Ochre",
+          "color": "#D9A441"
+        }
+      ],
+      "specs": {
+        "Volume": "20 L",
+        "Laptop sleeve": "Up to 15 inches",
+        "Material": "Waxed canvas, leather",
+        "Weight": "980 g"
+      },
+      "featured": true,
+      "addedDaysAgo": 14,
+      "reviews": [
+        {
+          "author": "Hakim F.",
+          "rating": 5,
+          "body": "Rode through a storm and the laptop stayed dry.",
+          "daysAgo": 8
+        },
+        {
+          "author": "Zoe M.",
+          "rating": 4,
+          "body": "Straps were stiff for the first few weeks, then perfect.",
+          "daysAgo": 12
+        },
+        {
+          "author": "Leo V.",
+          "rating": 5,
+          "body": "Looks better the more I use it.",
+          "daysAgo": 13
+        }
+      ]
+    },
+    {
+      "id": "tote",
+      "name": "Market Tote",
+      "category": "carry",
+      "tagline": "Heavy cotton, long handles",
+      "description": "Long enough handles to go over a coat, and strong enough for a full weekly shop. Folds down to the size of a paperback.",
+      "priceSen": 5900,
+      "compareAtSen": 7500,
+      "stock": 54,
+      "art": "tote",
+      "variants": [
+        {
+          "name": "Harbour blue",
+          "color": "#3B5B8C"
+        },
+        {
+          "name": "Olive",
+          "color": "#7A8B5A"
+        },
+        {
+          "name": "Clay",
+          "color": "#C9543A"
+        }
+      ],
+      "specs": {
+        "Volume": "16 L",
+        "Material": "16 oz cotton canvas",
+        "Max load": "15 kg",
+        "Care": "Machine wash cold"
+      },
+      "featured": false,
+      "addedDaysAgo": 30,
+      "reviews": [
+        {
+          "author": "Nina E.",
+          "rating": 5,
+          "body": "Carried a watermelon in it. No complaints.",
+          "daysAgo": 9
+        },
+        {
+          "author": "Faiz A.",
+          "rating": 4,
+          "body": "Handles are the right length.",
+          "daysAgo": 28
+        }
+      ]
+    },
+    {
+      "id": "bottle",
+      "name": "Trail Insulated Bottle",
+      "category": "carry",
+      "tagline": "Cold 24 hours, hot 12",
+      "description": "Double-walled steel with a lid you can open with one hand. It fits a car cup holder and does not sweat in your bag.",
+      "priceSen": 9500,
+      "compareAtSen": null,
+      "stock": 44,
+      "art": "bottle",
+      "variants": [
+        {
+          "name": "Sky",
+          "color": "#7FA9C4"
+        },
+        {
+          "name": "Signal red",
+          "color": "#C8372D"
+        },
+        {
+          "name": "Charcoal",
+          "color": "#4A5056"
+        },
+        {
+          "name": "Ochre",
+          "color": "#D9A441"
+        }
+      ],
+      "specs": {
+        "Capacity": "600 ml",
+        "Material": "Stainless steel",
+        "Keeps cold": "24 hours",
+        "Keeps hot": "12 hours"
+      },
+      "featured": false,
+      "addedDaysAgo": 20,
+      "reviews": [
+        {
+          "author": "Tara S.",
+          "rating": 5,
+          "body": "Ice was still there the next morning.",
+          "daysAgo": 6
+        },
+        {
+          "author": "Ming H.",
+          "rating": 4,
+          "body": "One-hand lid works well while cycling.",
+          "daysAgo": 18
+        }
+      ]
+    },
+    {
+      "id": "umbrella",
+      "name": "Squall Umbrella",
+      "category": "carry",
+      "tagline": "Opens to 104 cm, wind-tested",
+      "description": "Fibreglass ribs flex in a gust and spring back. The curved handle is ash, and it hooks over a chair or your arm.",
+      "priceSen": 13900,
+      "compareAtSen": null,
+      "stock": 17,
+      "art": "umbrella",
+      "variants": [
+        {
+          "name": "Ochre",
+          "color": "#D9A441"
+        },
+        {
+          "name": "Pine",
+          "color": "#2F6F62"
+        },
+        {
+          "name": "Signal red",
+          "color": "#C8372D"
+        }
+      ],
+      "specs": {
+        "Canopy": "104 cm",
+        "Ribs": "8, fibreglass",
+        "Handle": "Ash wood",
+        "Weight": "520 g"
+      },
+      "featured": false,
+      "addedDaysAgo": 44,
+      "reviews": [
+        {
+          "author": "Ruth B.",
+          "rating": 5,
+          "body": "Survived a proper monsoon downpour.",
+          "daysAgo": 14
+        },
+        {
+          "author": "Adam G.",
+          "rating": 4,
+          "body": "Longer than I expected, but sturdy.",
+          "daysAgo": 41
+        }
+      ]
+    }
+  ]
+}

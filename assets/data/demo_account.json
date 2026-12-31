@@ -1,0 +1,15 @@
+{
+  "name": "Dana Rivers",
+  "email": "demo@cartwell.example",
+  "password": "cartwell-demo-1",
+  "addresses": [
+    {"label": "Home", "recipient": "Dana Rivers", "phone": "0123456789", "line1": "18 Jalan Kenanga", "line2": "Unit 7-2", "city": "Alor Setar", "state": "Kedah", "postcode": "05100", "isDefault": true},
+    {"label": "Office", "recipient": "Dana Rivers", "phone": "0123456789", "line1": "42 Lebuh Pantai", "line2": "", "city": "George Town", "state": "Pulau Pinang", "postcode": "10300", "isDefault": false}
+  ],
+  "wishlist": ["radio", "armchair", "tasklamp"],
+  "orders": [
+    {"daysAgo": 9, "delivery": "standard", "items": [{"productId": "mug", "variant": "Ochre", "quantity": 2}, {"productId": "notebook", "variant": "Olive", "quantity": 1}]},
+    {"daysAgo": 34, "delivery": "express", "items": [{"productId": "headphones", "variant": "Plum", "quantity": 1}]},
+    {"daysAgo": 61, "delivery": "standard", "cancelled": true, "items": [{"productId": "umbrella", "variant": "Pine", "quantity": 1}]}
+  ]
+}
